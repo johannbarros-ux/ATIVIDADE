@@ -25,25 +25,13 @@ console.log("Subtração:", numero1 - numero2);
 console.log("Multiplicação:", numero1 * numero2);
 console.log("Divisão:", numero1 / numero2);
 console.log("Resto da divisão:", numero1 % numero2);
-
-// O primeiro número é maior que o segundo?
 console.log("O primeiro é maior?", numero1 > numero2);
-
-// Os números são estritamente iguais?
 console.log("São estritamente iguais?", numero1 === numero2);
-
-
-// PARTE 4 — Entrada e conversão
 const n1 = Number(prompt("PARTE 4 — Digite o primeiro número:"));
 const n2 = Number(prompt("PARTE 4 — Digite o segundo número:"));
-
 console.log("Soma dos valores:", n1 + n2);
 console.log("Tipo de n1:", typeof n1);
 console.log("Tipo de n2:", typeof n2);
-
-// Uma entrada inválida, como "abc", resulta em NaN.
-
-
 // PARTE 5.1 — Maioridade
 const idadeVerificacao = Number(prompt("PARTE 5.1 — Digite uma idade:"));
 
@@ -54,7 +42,6 @@ if (idadeVerificacao >= 18) {
 }
 
 
-// PARTE 5.2 — Classificação de nota
 const nota = Number(prompt("PARTE 5.2 — Digite uma nota de 0 a 100:"));
 
 if (nota >= 90) {
@@ -66,7 +53,6 @@ if (nota >= 90) {
 }
 
 
-// PARTE 5.3 — Número par ou ímpar
 const numeroParImpar = Number(prompt("PARTE 5.3 — Digite um número inteiro:"));
 
 if (numeroParImpar % 2 === 0) {
